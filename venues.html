@@ -15,14 +15,14 @@
   <meta property="og:url" content="https://ekamraevents.in/venues.html">
   <meta property="og:title" content="Best Wedding Venues in Bhubaneswar | Ekamra Events">
   <meta property="og:description" content="Compare costs, sizes, and Google Reviews for the top wedding venues in Bhubaneswar, Cuttack, and Puri.">
-  <meta property="og:image" content="https://ekamraevents.in/Logo.webp">
+  <meta property="og:image" content="https://ekamraevents.in/logo-icon.png">
   <meta property="og:locale" content="en_IN">
   
-  <link rel="icon" href="Logo.webp">
+  <link rel="icon" href="logo-icon.png">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
   
   <!-- ItemList Schema for "Top Venues" Rich Snippet SEO -->
   <script type="application/ld+json">
@@ -64,13 +64,25 @@
     .v-review { font-size: 13px; color: #6c625b; font-style: italic; background: #faf9f7; padding: 12px; border-radius: 6px; border-left: 3px solid var(--gold-light); }
     .footer{background:var(--ink);color:#ffffffb5;padding:54px 0 22px}.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer h4{color:#fff;margin:0 0 12px}.footer p,.footer li{font-size:14px;margin:5px 0}.footer ul{list-style:none;padding:0}.copyright{border-top:1px solid #ffffff19;margin-top:38px;padding-top:18px;font-size:13px;display:flex;justify-content:space-between;gap:12px}
     @media(max-width:800px){.links{display:none}.footgrid{grid-template-columns:1fr}}
+  
+    .navin > a {min-width:0}
+    .navin img,.footer img {flex-shrink:0;width:auto;aspect-ratio:1;height:55px;object-fit:contain}
+    .footer img {height:35px}
+    @media(max-width:800px){
+      .navin{height:auto;min-height:86px;flex-wrap:wrap;gap:8px;padding:10px 0}
+      .nav .links{display:flex;flex-wrap:wrap;gap:10px 16px}
+      .nav .links .button{padding:7px 12px}
+      .hero .container{padding-top:210px}
+    }
+    @media(max-width:460px){.brand{font-size:25px}.tag{font-size:8px}.hero h1{font-size:42px}}
   </style>
+  <script src="analytics.js" defer></script>
 </head>
 <body>
   <header class="nav">
     <div class="container navin">
       <a href="index.html" aria-label="Ekamra Events Homepage" style="display: flex; align-items: center; gap: 15px;">
-        <img src="Logo.webp" alt="Ekamra Events Logo" style="height: 55px; border-radius: 4px;">
+        <img src="logo-icon.png" alt="Ekamra Events gold monogram" style="width:55px;height:55px;object-fit:contain; ">
         <div>
           <span class="brand">Ekamra Events</span>
           <span class="tag">GATEWAY TO YOUR PREMIUM WEDDING</span>
@@ -78,7 +90,7 @@
       </a>
       <nav class="links">
         <a href="index.html#story">Our Story</a>
-        <a href="venues.html" style="color:var(--gold-light);">Venues</a>
+        <a href="blog.html">Blog</a>
         <a href="index.html#packages">Packages</a>
         <a class="button wine" href="https://wa.me/916370274787?text=Hello%20Ekamra%20Events%2C%20can%20you%20please%20plan%20our%20events%20%3F" target="_blank" rel="noreferrer" aria-label="WhatsApp Us">WhatsApp Us</a>
       </nav>
@@ -294,7 +306,7 @@
       <div class="footgrid">
         <div>
           <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
-             <img src="Logo.webp" alt="Ekamra Events Logo" style="height: 35px; border-radius: 2px;">
+             <img src="logo-icon.png" alt="Ekamra Events gold monogram" style="height: 35px; ">
              <div class="brand" style="color:#fff; font-size:24px;">Ekamra Events</div>
           </div>
           <p>Gateway to your premium wedding. Bhubaneswar's trusted wedding & event planners.</p>
@@ -305,6 +317,7 @@
             <li><a href="index.html#story">Our Story</a></li>
             <li><a href="index.html#packages">Packages</a></li>
             <li><a href="venues.html">View Venues</a></li>
+            <li><a href="blog.html">Blog</a></li>
           </ul>
         </div>
         <div>
